@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+</head>
+<body>
+
+    <form action="/addPerson" method="POST">  <!--Envoie les champs en post vers /addperson-->
+        <label for="form_nom">nom:</label> <!--lié a l'input form_nom-->
+        <input type="text" id="form_nom" name="valNom" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+        <label for="form_prenom">prenom:</label> <!--lié a l'input form_prenom-->
+        <input type="text" id="form_prenom" name="valPrenom" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+
+        <label for="form_points">Points:</label> <!--lié a l'input form_points-->
+        <input type="text" id="form_points" name="valPoints" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+        <button type="submit">Insérer</button> <!--soumettre-->
+    </form>
+
+    
+</body>
+</html>
