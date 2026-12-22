@@ -1,0 +1,103 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #222222;
+    margin: 24px;
+}
+
+
+h1 {
+    margin: 0 auto 15px;
+    max-width: 800px;
+    text-align: center;
+}
+
+.persons-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #c7cbd2;
+}
+
+.persons-table th,
+.persons-table td {
+    padding: 10px 15px;
+    border: 1px solid #d8dbe1;
+}
+
+.persons-table thead th {
+    background-color: #006097;
+    color: white;
+    font-weight: 800;
+    text-align: center;
+
+}
+
+
+.persons-table tbody td{
+    font-size: 15px;
+}
+
+.persons-table tbody tr:hover {
+    background-color: #f7faff;
+}
+
+
+.persons-table tfoot td {
+    background-color: #ececec;
+    color: #333333;
+    font-size: 0.95rem;
+    border-top: 1px solid #cfd4dc;
+}
+
+.persons-table tfoot .total-col {
+    text-align: right;
+}
+.toolbar {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 10px;
+    border: 1px solid #d9dee5;
+    background-color: white;
+}
+
+.toolbar a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border-radius: 2px;
+    font-weight: 600;
+    transition: opacity 0.15s ease;
+    padding: 8px 12px;
+}
+
+.toolbar a:hover {
+    opacity: 0.90;
+}
+
+.toolbar a[href*="datejson"]{
+    background-color: #a6810f;
+
+}
+
+.toolbar a[href*="formDelete"]{
+    background-color: #ff0000;
+
+}
+.toolbar a[href*="formUpdate"]{
+    background-color: #000000;
+
+}
+.toolbar a[href*="formAdd"]{
+    background-color: #00ff04;
+
+}

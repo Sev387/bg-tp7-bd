@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> <!-- Feuille de style externe -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Results</h1>
+
+    <table class="persons-table">
+        <thead>
+            <tr>
+                <th>N°</th>
+                <th>Nom</th>
+                <th>Prenom</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% for row in data %} <!--boucle sur chaque ligne-->
+        <tr>
+            <td>{{row[0]}}</td> <!--ID-->
+            <td>{{row[1]}}</td> <!--nom-->>
+            <td>{{row[2]}}</td> <!--prenom-->
+            <td>{{row[3]}}</td> <!--points--> 
+        </tr>
+        {% endfor %}
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="2">{{ nb_lignes }} ligne(s)</td> <!--compteur total-->>
+                <td colspan="2" class="total-col"> Total points = {{ total_points}}</td><!--somme des points-->>
+            </tr>
+        </tfoot>
+    </table>
+
+
+    <nav class="toolbar" aria-label="Actions">
+        <a href="{{url_for('date_json')}}">console Tableau</a>
+        <a href="{{url_for('form_delete')}}">Supprimer</a>
+        <a href="{{url_for('form_update')}}">Modifier</a>
+        <a href="{{url_for('form_add')}}">Ajouter</a>
+    </nav>
+    
+</body>
+</html>

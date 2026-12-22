@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mise a jour</title>
+</head>
+<body>
+
+    <form action="/updatePerson" method="POST">  <!--Envoie les champs en post vers /updateperson-->
+
+        <label for="form_id">ID:</label> <!--lié a l'input form_Id-->
+        <input type="text" id="form_id" name="valId" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+
+        <label for="form_nom">nom:</label> <!--lié a l'input form_nom-->
+        <input type="text" id="form_nom" name="valNom" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+        <label for="form_prenom">prenom:</label> <!--lié a l'input form_prenom-->
+        <input type="text" id="form_prenom" name="valPrenom" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+
+        <label for="form_points">Points:</label> <!--lié a l'input form_points-->
+        <input type="text" id="form_points" name="valPoints" required> <!--champ texte obligatoire-->
+        <br>
+        <br>
+
+        <button type="submit">Edit</button> <!--soumettre la mise a jour-->
+    </form>
+
+    <a href="{{ url_for('index') }}">Retour</a>
+
+    
+</body>
+</html>
